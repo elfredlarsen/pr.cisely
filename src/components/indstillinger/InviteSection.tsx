@@ -65,7 +65,7 @@ export function InviteSection() {
         <label htmlFor="signup-key" className="text-sm font-medium">
           Adgangsnøgle
         </label>
-        <div className="flex gap-2">
+        <div className="flex items-center gap-2">
           <Input
             id="signup-key"
             readOnly
@@ -77,6 +77,7 @@ export function InviteSection() {
             type="button"
             variant="outline"
             size="icon"
+            className="min-h-11 min-w-11"
             aria-label={visible ? "Skjul adgangsnøgle" : "Vis adgangsnøgle"}
             onClick={() => setVisible((v) => !v)}
           >
@@ -86,6 +87,7 @@ export function InviteSection() {
             type="button"
             variant="outline"
             size="icon"
+            className="min-h-11 min-w-11"
             aria-label="Kopiér adgangsnøgle"
             onClick={() => copy(key, "key")}
           >

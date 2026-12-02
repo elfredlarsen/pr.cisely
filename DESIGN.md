@@ -32,8 +32,11 @@ Flade (UI):
 
 Statusfarver — mørknet så hvid tekst når WCAG AA. Gul kan ikke nå 4,5:1
 med hvid tekst og bruger derfor mørk tekst:
+Som tekst på baggrund (ikke kun på knapper) klarer de sig også: success
+#15803d giver 4,8:1 på #fafafa og 5,0:1 på #ffffff, fejl #b91c1c giver 6,2:1
+på #fafafa.
 	- Bekræftelse (success): #15803d + hvid tekst              — 5,0:1
-	- Fejl (destructive):    #c0344d + hvid tekst              — 5,5:1
+	- Fejl (destructive):    #b91c1c + hvid tekst              — 6,5:1
 	- Advarsel (warning):    #ffd23a + mørk tekst (#1a1a1a)    — 11,8:1
 	- Info:                  #0e7490 + hvid tekst              — 5,4:1
 
@@ -41,7 +44,9 @@ Typografi
 	- Font: Poppins (samme som logoet)
 	- Overskrifter: 600 (semibold)
 	- Brødtekst: 400 (regular)
-	- Tal i timeren: 500 (medium), monospaced (fast-bredde)
+	- Tal i timeren er en undtagelse: systemets skrift med fast bredde
+	  (tabular-nums) og vægt 500 (medium), ikke Poppins. Tallene skal være
+	  lette at aflæse, mens de tæller.
 
 Stopur-knapper (hvid tekst og ikon) — tre lige store knapper på faste pladser
 (Nulstil, Afslut, Start/Pause/Fortsæt), 56 px høje, 12 px hjørner, glaseffekt.
@@ -61,7 +66,9 @@ Mørk tilstand (Lyst / Mørkt / Følg systemet i Indstillinger):
 	- Tekst primær:        #ededf0
 	- Tekst sekundær:      #a1a1aa (på #0f0f12)   — 7,8:1
 	- Kant:                #2e2e35
-	- Primær accent:       #a855f7 + hvid tekst
+	- Primær accent:       #9333ea + hvid tekst      — 5,4:1
 	- Stopur-knapperne beholder samme farver som i lyst tema.
+	- Bekræftelse (success): #10b981 + mørk tekst (#0f0f12)   — 7,5:1
+	- Tekst i primærfarven (links): #c084fc på mørk baggrund  — 6,7:1
 
 - Enkelt-sletning og kategoriskift i tabeller bekræftes ikke: sletning kan fortrydes i 5 sekunder, kategori kan rettes igen. Sletning af en hel dag eller alt bekræftes stadig.

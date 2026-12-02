@@ -77,7 +77,7 @@ export function CategoryLabelEditor({
   };
 
   return (
-    <div className="flex flex-1 items-center gap-1 min-w-0">
+    <div className="flex flex-1 items-center gap-2 min-w-0">
       {editing ? (
         <Input
           autoFocus
@@ -109,7 +109,7 @@ export function CategoryLabelEditor({
           type="button"
           size="icon"
           variant="ghost"
-          className="h-7 w-7 text-muted-foreground"
+          className="min-h-11 min-w-11 text-muted-foreground"
           onClick={() => setEditing(true)}
           disabled={busy}
           aria-label={`Omdøb ${row.label}`}
@@ -123,7 +123,7 @@ export function CategoryLabelEditor({
             type="button"
             size="icon"
             variant="ghost"
-            className="h-7 w-7 text-muted-foreground hover:text-destructive"
+            className="min-h-11 min-w-11 text-muted-foreground hover:text-destructive"
             disabled={busy || editing || isSoleActive}
             aria-label={`Slet ${row.label}`}
             aria-describedby={isSoleActive ? protectionMessageId : undefined}

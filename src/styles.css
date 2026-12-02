@@ -16,6 +16,7 @@
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
+  --color-primary-text: var(--primary-text);
   --color-primary-foreground: var(--primary-foreground);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
@@ -66,7 +67,7 @@
   --accent-foreground: #1a1a1a;
   --destructive: #b91c1c;
   --destructive-foreground: #ffffff;
-  --success: #059669;
+  --success: #15803d;
   --success-foreground: #ffffff;
   --warning: #ffd23a;
   --warning-foreground: #1a1a1a;
@@ -86,6 +87,9 @@
   --shadow-card: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 16px -8px rgb(0 0 0 / 0.08);
   --shadow-glass: inset 0 1px 0 rgb(255 255 255 / 0.25), inset 0 -8px 16px -8px rgb(0 0 0 / 0.18), 0 4px 12px -4px rgb(0 0 0 / 0.25);
   --brand-primary: var(--primary);
+  /* Primærfarven som tekst: i lyst tema = primærfarven, i mørkt tema en lysere
+     nuance, så tekst på mørk baggrund når 4,5:1. */
+  --primary-text: var(--primary);
   --overlay: rgb(0 0 0 / 0.5);
   color-scheme: light;
 
@@ -101,7 +105,7 @@
   --card-foreground: #ededf0;
   --popover: #18181c;
   --popover-foreground: #ededf0;
-  --primary: #a855f7;
+  --primary: #9333ea;
   --primary-foreground: #ffffff;
   --secondary: #26262c;
   --secondary-foreground: #ededf0;
@@ -111,8 +115,8 @@
   --accent-foreground: #ededf0;
   --destructive: #dc2626;
   --destructive-foreground: #ffffff;
-  --success: #047857;
-  --success-foreground: #ffffff;
+  --success: #10b981;
+  --success-foreground: #0f0f12;
   --warning: #ffd23a;
   --warning-foreground: #1a1a1a;
   --info: #0e7490;
@@ -120,6 +124,7 @@
   --border: #2e2e35;
   --input: #3a3a42;
   --ring: #c084fc;
+  --primary-text: #c084fc;
   --timer-primary: #9333ea;
   --timer-start: #15803d;
   --timer-pause: #1d4ed8;
@@ -180,6 +185,12 @@
 }
 .scrollbar-purple::-webkit-scrollbar-thumb:hover {
   background-color: color-mix(in oklab, var(--color-brand) 80%, black);
+}
+
+/* Mørk tilstand: #9333ea er primærfarven som knapbaggrund (hvid tekst 5,4:1),
+   men som tekst på mørk baggrund skal den være lysere for at nå 4,5:1. */
+.dark .text-primary {
+  color: var(--color-primary-text);
 }
 
 /* Brand gradient (pr:cisely) */

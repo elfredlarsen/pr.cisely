@@ -47,7 +47,7 @@ export function DateNavigator({ value, onChange, datesWithData }: Props) {
     value.getDate() === now.getDate();
 
   return (
-    <div className="flex flex-col items-center gap-1">
+    <div className="flex flex-col items-center gap-2">
     <div className="flex items-center justify-center gap-2">
       <IconTooltip label="Forrige dag">
         <Button
@@ -107,14 +107,14 @@ export function DateNavigator({ value, onChange, datesWithData }: Props) {
         </Button>
       </IconTooltip>
     </div>
-      <div className="flex items-center justify-center sm:min-h-9">
+      <div className="flex items-center justify-center sm:min-h-11">
         {!isToday && (
           <Button
             type="button"
             variant="outline"
             size="sm"
             onClick={() => onChange(new Date())}
-            className="min-h-9 px-3 text-xs"
+            className="min-h-11 px-3 text-xs"
           >
             I dag
           </Button>

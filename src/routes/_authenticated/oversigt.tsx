@@ -281,7 +281,7 @@ function OversigtPage() {
                     type="button"
                     variant="ghost"
                     size="sm"
-                    className="min-h-9 whitespace-nowrap px-2 text-xs font-normal text-muted-foreground hover:bg-destructive/15 hover:text-destructive"
+                    className="min-h-11 whitespace-nowrap px-2 text-xs font-normal text-muted-foreground hover:bg-destructive/15 hover:text-destructive"
                   >
                     <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
                     Slet dag

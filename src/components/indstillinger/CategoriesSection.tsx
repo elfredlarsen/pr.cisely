@@ -173,12 +173,12 @@ export function CategoriesSection() {
               key={c.value}
               className="flex min-h-11 flex-wrap items-center justify-between gap-2 px-3 py-2"
             >
-              <div className="flex items-center gap-1">
+              <div className="flex items-center gap-2">
                 <Button
                   type="button"
                   size="icon"
                   variant="ghost"
-                  className="h-7 w-7"
+                  className="min-h-11 min-w-11"
                   onClick={() => move(i, -1)}
                   disabled={i === 0}
                   aria-label={`Flyt ${c.label} op`}
@@ -189,7 +189,7 @@ export function CategoriesSection() {
                   type="button"
                   size="icon"
                   variant="ghost"
-                  className="h-7 w-7"
+                  className="min-h-11 min-w-11"
                   onClick={() => move(i, 1)}
                   disabled={i === visible.length - 1}
                   aria-label={`Flyt ${c.label} ned`}
