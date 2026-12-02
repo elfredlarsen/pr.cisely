@@ -70,5 +70,8 @@ Mørk tilstand (Lyst / Mørkt / Følg systemet i Indstillinger):
 	- Stopur-knapperne beholder samme farver som i lyst tema.
 	- Bekræftelse (success): #10b981 + mørk tekst (#0f0f12)   — 7,5:1
 	- Tekst i primærfarven (links): #c084fc på mørk baggrund  — 6,7:1
+	- Fejlknapper: #dc2626 + hvid tekst — 4,8:1; baggrundsfarven bevares.
+	- Fejltekst og røde ikoner: #f87171 — 6,9:1 på #0f0f12,
+	  6,4:1 på #18181c og 5,4:1 på #26262c. Bruges også ved hover.
 
 - Enkelt-sletning og kategoriskift i tabeller bekræftes ikke: sletning kan fortrydes i 5 sekunder, kategori kan rettes igen. Sletning af en hel dag eller alt bekræftes stadig.

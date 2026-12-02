@@ -33,6 +33,7 @@ export function DaySummary({
           <ToggleGroup
             type="single"
             size="sm"
+            className="gap-2"
             value={format}
             onValueChange={(v) => v && onFormatChange(v as SummaryFormat)}
             aria-label="Vælg visningsformat for samlet tid"
@@ -41,7 +42,7 @@ export function DaySummary({
               value="decimal"
               aria-label="Decimaltimer, fx 1,50 t"
               title="Decimaltimer (fx 1,50 t)"
-              className="px-3 text-xs"
+              className="min-h-11 min-w-11 px-3 text-xs"
             >
               timer
             </ToggleGroupItem>
@@ -49,7 +50,7 @@ export function DaySummary({
               value="hm"
               aria-label="Timer og minutter, fx 1 t 30 min"
               title="Timer og minutter (fx 1 t 30 min)"
-              className="px-3 text-xs"
+              className="min-h-11 min-w-11 px-3 text-xs"
             >
               hh:mm
             </ToggleGroupItem>

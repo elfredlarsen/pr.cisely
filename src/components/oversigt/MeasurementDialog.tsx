@@ -326,7 +326,7 @@ export function MeasurementDialog({
                   size="sm"
                   disabled={disabled}
                   onClick={() => handleDuration(msToDurationInput(cur + min * 60000))}
-                  className="min-h-11 min-w-0 px-1 tabular-nums sm:min-h-9"
+                  className="min-h-11 min-w-11 px-1 tabular-nums"
                 >
                   {min > 0 ? `+${min}` : `−${-min}`} min
                 </Button>

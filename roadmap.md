@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Klikflader: Fold alle, Vis som og tidsjustering mindst 44×44 px med 8 px luft
+- [x] Mørk fejlfarve: adskil tekst/ikoner fra knapbaggrunde og dokumentér i DESIGN.md
+
 - [x] Fjern offline-køen; fejl i gem-vinduet; ryd precisely.offline-queue.v1
 - [x] Fjern measurements.hidden og measurements.category
 - [x] Erstat measurements.category med category_id + backfill

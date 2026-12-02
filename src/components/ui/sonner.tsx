@@ -21,7 +21,7 @@ const Toaster = ({ ...props }: ToasterProps) => {
           title: "group-[.toast]:!font-medium",
           description: "group-[.toast]:!text-muted-foreground group-[.toast]:text-xs",
           success: "[&_[data-icon]]:!text-success",
-          error: "[&_[data-icon]]:!text-destructive",
+          error: "[&_[data-icon]]:!text-destructive-text",
           warning: "[&_[data-icon]]:!text-warning",
           info: "[&_[data-icon]]:!text-info",
           actionButton:

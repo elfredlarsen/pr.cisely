@@ -25,6 +25,7 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
+  --color-destructive-text: var(--destructive-text);
   --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
   --color-input: var(--input);
@@ -66,6 +67,7 @@
   --accent: #f2f2f5;
   --accent-foreground: #1a1a1a;
   --destructive: #b91c1c;
+  --destructive-text: var(--destructive);
   --destructive-foreground: #ffffff;
   --success: #15803d;
   --success-foreground: #ffffff;
@@ -114,6 +116,7 @@
   --accent: #26262c;
   --accent-foreground: #ededf0;
   --destructive: #dc2626;
+  --destructive-text: #f87171;
   --destructive-foreground: #ffffff;
   --success: #10b981;
   --success-foreground: #0f0f12;
@@ -191,6 +194,11 @@
    men som tekst på mørk baggrund skal den være lysere for at nå 4,5:1. */
 .dark .text-primary {
   color: var(--color-primary-text);
+}
+
+/* Adskil fejltekst/ikoner fra røde knapbaggrunde, også i hover-varianter. */
+@utility text-destructive {
+  color: var(--destructive-text) !important;
 }
 
 /* Brand gradient (pr:cisely) */

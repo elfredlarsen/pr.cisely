@@ -218,7 +218,7 @@ function OversigtPage() {
                     variant="ghost"
                     size="sm"
                     onClick={toggleAll}
-                    className="min-h-9 px-2 text-xs font-normal text-muted-foreground hover:text-foreground"
+                    className="min-h-11 min-w-11 px-2 text-xs font-normal text-muted-foreground hover:text-foreground"
                   >
                     {allOpen ? (
                       <ChevronsDownUp className="h-3.5 w-3.5" aria-hidden="true" />
