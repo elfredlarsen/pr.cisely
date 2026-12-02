@@ -171,7 +171,7 @@ export function CategoriesSection() {
           return (
             <li
               key={c.value}
-              className="flex min-h-11 items-center justify-between gap-2 px-3 py-2"
+              className="flex min-h-11 flex-wrap items-center justify-between gap-2 px-3 py-2"
             >
               <div className="flex items-center gap-1">
                 <Button
@@ -203,7 +203,9 @@ export function CategoriesSection() {
                 isSoleActive={isLastActive}
                 protectionMessageId={`${id}-protection`}
               />
-              <div className="flex items-center gap-2">
+              <div
+                className={`flex items-center gap-2 ${isLastActive ? "w-full justify-end sm:w-auto" : ""}`}
+              >
                 {isLastActive && (
                   <span
                     id={`${id}-protection`}
