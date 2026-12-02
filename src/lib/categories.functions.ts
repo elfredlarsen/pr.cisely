@@ -109,11 +109,30 @@ export const updateCategory = createServerFn({ method: "POST" })
 
 const deleteSchema = z.object({ id: z.string().uuid() });
 
+export function deletesLastActiveCategory(
+  rows: Array<Pick<CategoryRow, "id" | "hidden">>,
+  id: string,
+): boolean {
+  const target = rows.find((row) => row.id === id);
+  return Boolean(
+    target && !target.hidden && rows.filter((row) => !row.hidden).length === 1,
+  );
+}
+
 export const deleteCategory = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((input: unknown) => deleteSchema.parse(input))
   .handler(async ({ data, context }) => {
     const { supabase, userId } = context;
+
+    const { data: rows, error: readError } = await supabase
+      .from("categories")
+      .select("id, hidden")
+      .eq("user_id", userId);
+    if (readError) dbError("categories.delete", readError);
+    if (deletesLastActiveCategory(rows ?? [], data.id)) {
+      throw new Error("Du skal have mindst én aktiv kategori.");
+    }
 
     const { error } = await supabase
       .from("categories")
@@ -155,6 +174,13 @@ const setActiveSchema = z.object({
   active: z.array(z.string().min(1).max(80)).max(200).nullable(),
 });
 
+export function keepsAnActiveCategory(
+  rows: Array<Pick<CategoryRow, "value">>,
+  active: string[],
+): boolean {
+  return rows.some((row) => active.includes(row.value));
+}
+
 export const setActiveCategories = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
   .inputValidator((input: unknown) => setActiveSchema.parse(input))
@@ -169,6 +195,15 @@ export const setActiveCategories = createServerFn({ method: "POST" })
       return { ok: true };
     }
     const list = data.active;
+    const { data: rows, error: readError } = await supabase
+      .from("categories")
+      .select("value")
+      .eq("user_id", userId);
+    if (readError) dbError("active-categories.set", readError);
+    if (!keepsAnActiveCategory(rows ?? [], list)) {
+      throw new Error("Du skal have mindst én aktiv kategori.");
+    }
+
     const { error: e1 } = await supabase
       .from("categories")
       .update({ hidden: true })

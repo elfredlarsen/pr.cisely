@@ -197,14 +197,30 @@ export function CategoriesSection() {
                   <ArrowDown className="h-4 w-4" />
                 </Button>
               </div>
-              <CategoryLabelEditor row={c} htmlFor={id} />
-              <Switch
-                id={id}
-                checked={active}
-                disabled={isLastActive}
-                onCheckedChange={(v) => toggle(c.value, v)}
-                aria-label={`Aktivér ${c.label}`}
+              <CategoryLabelEditor
+                row={c}
+                htmlFor={id}
+                isSoleActive={isLastActive}
+                protectionMessageId={`${id}-protection`}
               />
+              <div className="flex items-center gap-2">
+                {isLastActive && (
+                  <span
+                    id={`${id}-protection`}
+                    className="text-right text-xs text-muted-foreground"
+                  >
+                    Du skal have mindst én kategori
+                  </span>
+                )}
+                <Switch
+                  id={id}
+                  checked={active}
+                  disabled={isLastActive}
+                  onCheckedChange={(v) => toggle(c.value, v)}
+                  aria-label={`Aktivér ${c.label}`}
+                  aria-describedby={isLastActive ? `${id}-protection` : undefined}
+                />
+              </div>
             </li>
           );
         })}

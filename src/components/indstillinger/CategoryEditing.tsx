@@ -26,9 +26,13 @@ import {
 export function CategoryLabelEditor({
   row,
   htmlFor,
+  isSoleActive,
+  protectionMessageId,
 }: {
   row: CategoryRow;
   htmlFor: string;
+  isSoleActive: boolean;
+  protectionMessageId: string;
 }) {
   const [editing, setEditing] = useState(false);
   const [label, setLabel] = useState(row.label);
@@ -120,8 +124,9 @@ export function CategoryLabelEditor({
             size="icon"
             variant="ghost"
             className="h-7 w-7 text-muted-foreground hover:text-destructive"
-            disabled={busy || editing}
+            disabled={busy || editing || isSoleActive}
             aria-label={`Slet ${row.label}`}
+            aria-describedby={isSoleActive ? protectionMessageId : undefined}
           >
             <Trash2 className="h-3.5 w-3.5" />
           </Button>
