@@ -25,6 +25,7 @@ export type Database = {
           user_id: string
           value: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           hidden?: boolean
@@ -53,6 +54,7 @@ export type Database = {
           sort_order: number
           value: string
         }
+        ComputedFields: never
         Insert: {
           label: string
           sort_order?: number
@@ -76,6 +78,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           category_id: string
           created_at?: string
@@ -113,6 +116,7 @@ export type Database = {
           day: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           category_id: string
           created_at?: string
@@ -143,6 +147,7 @@ export type Database = {
           retention_days: number | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id: string
@@ -172,9 +177,15 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      apply_retention_all: { Args: never; Returns: number }
-      delete_inactive_users: { Args: never; Returns: number }
-      delete_my_account: { Args: never; Returns: undefined }
+      apply_retention_all: { Args: Record<PropertyKey, never>; Returns: number }
+      delete_inactive_users: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
+      delete_my_account: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
     }
     Enums: {
       [_ in never]: never
