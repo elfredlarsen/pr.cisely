@@ -51,35 +51,33 @@ function PrivatlivPage() {
       <article className="w-full space-y-6 rounded-2xl border border-border/70 bg-card shadow-card p-6">
 
         <p className="text-sm leading-relaxed text-muted-foreground">
-          pr:cisely er et personligt værktøj til din egen tidsregistrering. Det bruges ikke af arbejdsgivere til at registrere ansattes arbejdstid, og dine data deles ikke med nogen.
+          pr:cisely er et personligt værktøj til din egen tidsregistrering. Dine data deles ikke med nogen.
         </p>
 
         <Section title="1. Hvem står bag">
           <p>
-            Dataansvarlig: Carina Larsen – kontakt:{" "}
+            Dataansvarlig: Carina Larsen, kontakt:{" "}
             <a href="mailto:elfredlarsen@gmail.com" className="underline underline-offset-2">
               elfredlarsen@gmail.com
             </a>
-            . Skriv til denne adresse med spørgsmål om dine data.
+            .
           </p>
         </Section>
 
         <Section title="2. Hvilke data gemmes">
-          <p>Din e-mail, din adgangskode (krypteret – vi kan ikke se den), dine registreringer (tider og kategorier), dine egne kategorier og dine indstillinger.</p>
-          <p>Vi gemmer ikke IP-adresser, placering eller fritekstnoter.</p>
+          <p>Din e-mail, din adgangskode (krypteret), dine registreringer (tider og kategorier), dine egne kategorier og dine indstillinger.</p>
         </Section>
 
         <Section title="3. Formål">
-          <p>Data bruges kun til at få appen til at virke for dig. Vi viser ingen reklamer, sælger ikke data og bruger ingen sporing.</p>
+          <p>Data bruges kun til at få appen til at virke for dig.</p>
         </Section>
 
         <Section title="4. Retsgrundlag">
-          <p>Vi behandler dine data for at levere den tjeneste, du selv har bedt om (aftale, jf. GDPR art. 6, stk. 1, litra b).</p>
+          <p>Vi behandler dine data for at levere den tjeneste du har bedt om ved oprettelse (aftale, jf. GDPR art. 6, stk. 1, litra b).</p>
         </Section>
 
         <Section title="5. Hvor data ligger">
-          <p>Data opbevares hos appens hosting- og databaseudbyder inden for EU/EØS eller med tilsvarende beskyttelse. Kun du kan se dine egne data.</p>
-          <p>Der bruges ingen cookies til sporing – kun det nødvendige for at holde dig logget ind.</p>
+          <p>Data opbevares hos appens hosting- og databaseudbyder inden for EU/EØS. Kun du kan se dine egne data.</p>
         </Section>
 
         <Section title="6. Hvor længe gemmes data">
@@ -92,13 +90,12 @@ function PrivatlivPage() {
             <li>Indsigt og kopi af dine data: skriv til kontaktmailen.</li>
             <li>Sletning af historik: gør det selv under Indstillinger.</li>
             <li>Sletning af hele kontoen: gør det selv under Indstillinger med "Slet min konto".</li>
-            <li>Vi svarer inden for 30 dage.</li>
             <li>Du kan klage til Datatilsynet (datatilsynet.dk).</li>
           </ul>
         </Section>
 
         <Section title="8. Brugervilkår">
-          <p>pr:cisely er kun til personlig brug. Adgang gives kun via invitationslink. Appen bruges på eget ansvar og leveres uden garanti for oppetid eller at data ikke går tabt. Vilkårene kan ændres; den gældende version står altid på denne side.</p>
+          <p>pr:cisely er kun til personlig brug. Appen bruges på eget ansvar og leveres uden garanti for oppetid eller at data ikke går tabt. Vilkårene kan ændres; den gældende version står altid på denne side.</p>
         </Section>
       </article>
       {!signedIn && (
