@@ -18,7 +18,7 @@ Lovable skal følge designguiden ved alle ændringer af brugerfladen (det står 
 
 | Princip | Regel |
 |---|---|
-| **Fitts' lov** | Klikbare elementer skal være mindst 44 × 44 px med mindst 8 px luft imellem. |
+| **Fitts' lov** | Klikbare elementer skal være mindst 44 × 44 px med mindst 8 px luft imellem på alle skærmstørrelser. |
 | **Millers lov** | Information skal grupperes og opsummeres. |
 | **Gestalt** | Det, der hører sammen, skal stå samlet. |
 | **Gradvis afsløring** | Sjældne funktioner skal ligge i en menu, ikke på forsiden. |
@@ -51,6 +51,7 @@ Lovable skal følge designguiden ved alle ændringer af brugerfladen (det står 
 | Fejl og slet | #b91c1c | #dc2626 (som tekst: #f87171) |
 | Advarsel (med mørk tekst) | #ffd23a | #ffd23a |
 | Info | #0e7490 | #0e7490 |
+| Pause | #1d4ed8 | #1d4ed8 |
 
 - Kun farverne i tabellen må bruges. Alle par opfylder kravet til kontrast, og nye farver skal måles, før de tages i brug.
 - Signaturgradienten (#6366f1 → #9333ea → #d946ef) må kun bruges i logo og favicon.
@@ -59,8 +60,8 @@ Lovable skal følge designguiden ved alle ændringer af brugerfladen (det står 
 
 ## 4. Skrift og komponenter
 
-- **Skrift:** Poppins skal bruges overalt. Overskrifter skal have vægt 600 og brødtekst 400.
-- **Uret:** tallene skal have fast bredde, så de ikke hopper.
+- **Skrift:** Poppins skal bruges overalt, undtagen i uret. Overskrifter skal have vægt 600 og brødtekst 400.
+- **Uret:** tallene skal bruge systemets skrift med fast bredde og vægt 500, så de ikke hopper.
 - **Stopurets knapper:** skal være tre lige store knapper på faste pladser, 56 px høje, med glaseffekt, tekst og ikon.
   - Start/Fortsæt skal være grøn (#15803d), Pause blå (#1d4ed8) og Afslut lilla (#9333ea).
   - Nulstil skal være en lys sekundær knap.
@@ -68,6 +69,7 @@ Lovable skal følge designguiden ved alle ændringer af brugerfladen (det står 
 - **Hjørner:** knapper og felter skal have 12 px, kort 16 px og dialoger 20 px.
 - **Menulinjen:** skal være frostet glas.
 - **Mus over:** klikbare elementer skal ændre sig, når musen er over dem.
+- **Beskeder:** skal vises nederst i midten og må ikke dække knapperne. Fortryd vises i 5 sekunder, andre beskeder i 3.
 
 ---
 
