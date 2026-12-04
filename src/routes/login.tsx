@@ -169,7 +169,7 @@ function LoginPage() {
               </p>
             </div>
           )}
-          <Button type="submit" className="w-full" disabled={loading}>
+          <Button type="submit" className="min-h-11 w-full" disabled={loading}>
             {loading ? "Vent..." : mode === "signin" ? "Log ind" : "Opret konto"}
           </Button>
         </form>
@@ -242,10 +242,11 @@ function LoginPage() {
                 variant="outline"
                 onClick={() => setForgotOpen(false)}
                 disabled={forgotLoading}
+                className="min-h-11"
               >
                 Annuller
               </Button>
-              <Button type="submit" disabled={forgotLoading || !forgotEmail}>
+              <Button type="submit" disabled={forgotLoading || !forgotEmail} className="min-h-11">
                 {forgotLoading ? "Sender..." : "Send link"}
               </Button>
             </DialogFooter>

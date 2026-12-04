@@ -410,7 +410,7 @@ export function MeasurementsList({
                       }}
                     >
                       <SelectTrigger
-                        className="h-9 sm:h-7 w-full min-w-0 border-transparent bg-transparent text-xs font-medium text-foreground/80 transition-colors hover:border-brand/40 hover:bg-brand/25 hover:text-foreground"
+                        className="min-h-11 w-full min-w-0 border-transparent bg-transparent text-xs font-medium text-foreground/80 transition-colors hover:border-brand/40 hover:bg-brand/25 hover:text-foreground"
                         aria-label={`Kategori for registrering, nu ${categoryLabel(m.category)}`}
                       >
                         <SelectValue className="truncate" />
@@ -438,7 +438,7 @@ export function MeasurementsList({
                           type="button"
                           variant="ghost"
                           onClick={() => onDelete(m.id)}
-                          className="h-11 w-12 px-0 py-0 sm:h-9 text-muted-foreground hover:bg-brand/25 hover:text-destructive"
+                          className="h-11 w-12 px-0 py-0 text-muted-foreground hover:bg-brand/25 hover:text-destructive"
                           aria-label="Slet registrering"
                         >
                           <Trash2 className="h-4 w-4" aria-hidden="true" />

@@ -17,10 +17,10 @@ const tabs = [
 const focusRing =
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 
-const tabBase = `inline-flex min-h-10 min-w-[96px] items-center justify-center rounded-lg px-4 text-[15px] font-medium text-muted-foreground transition-all hover:text-foreground max-[400px]:min-w-[80px] max-[400px]:px-3 ${focusRing}`;
+const tabBase = `inline-flex min-h-11 min-w-[96px] items-center justify-center rounded-lg px-4 text-[15px] font-medium text-muted-foreground transition-all hover:text-foreground max-[400px]:min-w-[80px] max-[400px]:px-3 ${focusRing}`;
 const tabActive = "bg-background font-semibold text-foreground shadow-sm hover:text-foreground";
 
-const menuItem = `flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm font-medium text-foreground transition-colors hover:bg-foreground/5 ${focusRing}`;
+const menuItem = `flex w-full items-center gap-3 rounded-lg min-h-11 px-3 py-2.5 text-left text-sm font-medium text-foreground transition-colors hover:bg-foreground/5 ${focusRing}`;
 
 export function TopNav() {
   const navigate = useNavigate();
@@ -63,7 +63,7 @@ export function TopNav() {
         <span className="max-[520px]:hidden">cisely</span>
       </Link>
 
-      <ul className="flex items-center gap-1 rounded-xl border border-border/50 bg-muted/70 p-1">
+      <ul className="flex items-center gap-2 rounded-xl border border-border/50 bg-muted/70 p-1">
         {tabs.map(({ label, to }) => (
           <li key={label}>
             <Link
@@ -83,7 +83,7 @@ export function TopNav() {
           <PopoverTrigger
             aria-label="Flere valg"
             title="Flere valg"
-            className={`inline-flex h-10 w-10 items-center justify-center rounded-full border border-border/60 bg-background/60 text-muted-foreground transition-colors hover:bg-foreground/5 hover:text-foreground data-[state=open]:bg-foreground/5 data-[state=open]:text-foreground ${focusRing}`}
+            className={`inline-flex h-11 w-11 items-center justify-center rounded-full border border-border/60 bg-background/60 text-muted-foreground transition-colors hover:bg-foreground/5 hover:text-foreground data-[state=open]:bg-foreground/5 data-[state=open]:text-foreground ${focusRing}`}
           >
             <MoreHorizontal className="h-5 w-5" aria-hidden="true" />
           </PopoverTrigger>

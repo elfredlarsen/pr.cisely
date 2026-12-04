@@ -48,6 +48,7 @@ Lovable skal følge designguiden ved alle ændringer af brugerfladen (det står 
 | Kant | #e6e6ea | #2e2e35 |
 | Primær (knapper, fokus) | #9333ea | #9333ea (som tekst: #c084fc) |
 | Bekræftelse | #15803d | #10b981 |
+| Pause (stopur) | #1d4ed8 | #1d4ed8 |
 | Fejl og slet | #b91c1c | #dc2626 (som tekst: #f87171) |
 | Advarsel (med mørk tekst) | #ffd23a | #ffd23a |
 | Info | #0e7490 | #0e7490 |

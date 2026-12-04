@@ -62,19 +62,19 @@ export function Stopwatch({ onRequestFinish, finishOpen = false }: Props) {
   const onStart = () => {
     toast.dismiss(UNDO_TOAST_ID);
     start();
-    announce("Måling startet");
+    announce("Tidtagning startet");
   };
   const onPause = () => {
     pause();
-    announce("Måling sat på pause");
+    announce("Tidtagning sat på pause");
   };
   const onResume = () => {
     resume();
-    announce("Måling genoptaget");
+    announce("Tidtagning genoptaget");
   };
   const onReset = () => {
     const snapshot = reset();
-    announce("Måling nulstillet");
+    announce("Tidtagning nulstillet");
     toast("Stopuret er nulstillet", {
       id: UNDO_TOAST_ID,
       duration: 5000,
@@ -94,7 +94,7 @@ export function Stopwatch({ onRequestFinish, finishOpen = false }: Props) {
       reset();
       return;
     }
-    announce(`Måling afsluttet: ${spokenTime(payload.endedAt.getTime() - payload.startedAt.getTime())}`);
+    announce(`Registrering afsluttet: ${spokenTime(payload.endedAt.getTime() - payload.startedAt.getTime())}`);
     onRequestFinish(payload.startedAt, payload.endedAt);
   };
 

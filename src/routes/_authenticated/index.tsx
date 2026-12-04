@@ -20,7 +20,7 @@ export const Route = createFileRoute("/_authenticated/")({
       {
         name: "description",
         content:
-          "Stopur til præcis tidsregistrering med pr:cisely — start, pause og fortsæt din måling.",
+          "Stopur til præcis tidsregistrering med pr:cisely — start, pause og fortsæt din tidtagning.",
       },
       { property: "og:title", content: "pr:cisely · Stopur" },
       {

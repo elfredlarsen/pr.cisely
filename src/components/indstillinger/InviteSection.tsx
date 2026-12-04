@@ -96,7 +96,7 @@ export function InviteSection() {
         </div>
       </div>
 
-      <Button type="button" className="w-full" onClick={() => copy(link, "link")}>
+      <Button type="button" className="min-h-11 w-full" onClick={() => copy(link, "link")}>
         {copied === "link" ? "Invitationslink kopieret" : "Kopiér invitationslink"}
       </Button>
     </div>
