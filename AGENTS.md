@@ -4,3 +4,4 @@
 - Category prefs live on categories (sort_order, hidden) and profiles.last_category_id (FK, ON DELETE SET NULL); never on profiles arrays or localStorage. Why: single source of truth, follows the user across devices.
 - ER diagram lives in docs/er-diagram.md and must be updated with schema changes. Why: keep documentation in sync.
 - Destructive text utilities use a separate text token from destructive backgrounds, including hover variants. Why: dark-theme error text needs contrast without changing button fills.
+- UI changes must follow DESIGN.md (design guide and style prompt). Why: consistent design across all pages.

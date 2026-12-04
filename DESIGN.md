@@ -1,77 +1,93 @@
-UI/UX-guideline — pr:cisely
+# Designguide – pr:cisely
 
-Generelt
-	- Tekst, knapper og meddelelser er på dansk.
-	- Klikbare elementer har mindst 8px luft mellem sig, så fejlklik undgås (Fitts' lov).
-	- Klikbare elementer er minimum 44×44px (Fitts' lov).
-	- Alle slet-handlinger bekræftes i en dialogboks med tydelige knapper: "Annuller" og "Slet".
-	- Kontrastforhold mindst 4.5:1 mellem tekst og baggrund (WCAG 2.1 AA).
-	- Fokus-tilstand er synlig for tastaturnavigation (focus-visible ring).
-	- Klikbare elementer ændrer sig visuelt ved hover.
-	- Afrundede hjørner på inputfelter og knapper.
+Sagsbehandleren i skranken skal kunne måle tiden uden at bruge for meget mental belastning, også midt i en samtale og med mange afbrydelser. Derfor gælder: få valg, store knapper, samme udtryk overalt og tydelig feedback.
 
-Tilgængelighed
-	- Reduceret bevægelse (prefers-reduced-motion) understøttes: animationer og overgange afkortes til næsten 0, men dialoger og beskeder forbliver synlige.
+Guiden gælder for alt, der bygges i pr:cisely.
 
-Farver
+---
 
-Signaturgradient (ton-i-ton lilla) — kun til dekoration (logo, kolon, favicon).
-Må ikke bruges på almindelige knapper eller baggrunde:
-	- Indigo:  #6366f1
-	- Lilla:   #9333ea (samme som primær accent)
-	- Fuchsia: #d946ef
-Små accenter (aktiv menulinje, rullebjælke) bruger primærfarven.
+## Stilprompt
 
-Flade (UI):
-	- Primær accent (knapper, fokus, aktiv): #9333ea + hvid tekst   — 5,4:1
-	- Baggrund:                    #fafafa
-	- Overflader (kort/dialoger):  #ffffff
-	- Tekst primær:                #1a1a1a
-	- Tekst sekundær:              #666666 (på #fafafa)             — 5,5:1
-	- Kant/input:                  #e6e6ea
+Lovable skal følge designguiden ved alle ændringer af brugerfladen (det står i `AGENTS.md`). Stilprompten sammenfatter stilen og bruges, når der skal laves nyt design.
 
-Statusfarver — mørknet så hvid tekst når WCAG AA. Gul kan ikke nå 4,5:1
-med hvid tekst og bruger derfor mørk tekst:
-Som tekst på baggrund (ikke kun på knapper) klarer de sig også: success
-#15803d giver 4,8:1 på #fafafa og 5,0:1 på #ffffff, fejl #b91c1c giver 6,2:1
-på #fafafa.
-	- Bekræftelse (success): #15803d + hvid tekst              — 5,0:1
-	- Fejl (destructive):    #b91c1c + hvid tekst              — 6,5:1
-	- Advarsel (warning):    #ffd23a + mørk tekst (#1a1a1a)    — 11,8:1
-	- Info:                  #0e7490 + hvid tekst              — 5,4:1
+> Brug et *calm*, *minimal* design med et *clean*, *sleek* look med *glassmorphism*, *soft rounded corners* og *subtle depth*. Lys neutral baggrund, én lilla accentfarve (#9333ea), *soft shadows* og *generous whitespace*. Skriften er Poppins. Den samlede tone skal føles *clear and trustworthy*.
 
-Typografi
-	- Font: Poppins (samme som logoet)
-	- Overskrifter: 600 (semibold)
-	- Brødtekst: 400 (regular)
-	- Tal i timeren er en undtagelse: systemets skrift med fast bredde
-	  (tabular-nums) og vægt 500 (medium), ikke Poppins. Tallene skal være
-	  lette at aflæse, mens de tæller.
+---
 
-Stopur-knapper (hvid tekst og ikon) — tre lige store knapper på faste pladser
-(Nulstil, Afslut, Start/Pause/Fortsæt), 56 px høje, 12 px hjørner, glaseffekt.
-Før start er Nulstil og Afslut dæmpede.
-Kort: 16 px hjørner, svag skygge. Dialoger: 20 px hjørner, sløret baggrund.
-Menulinjen er frostet glas.
-	- Start/Fortsæt: #15803d (skovgrøn, Play-ikon)       — 5,0:1
-	- Pause: #1d4ed8 (klar blå, Pause-ikon)               — 6,7:1
-	- Afslut: #9333ea (lilla, flueben-ikon)               — 5,4:1
-	- Nulstil: sekundær knap (lys/dæmpet baggrund, kant, mørk tekst, samme størrelse) — underordnet Afslut og Pause/Fortsæt.
-	- Nulstil bekræftes ikke, men kan fortrydes i 5 sekunder ("Fortryd"-besked).
-	  Undtagelse fra bekræftelsesreglen, da ingen gemte data slettes.
+## 1. Principper
 
-Mørk tilstand (Lyst / Mørkt / Følg systemet i Indstillinger):
-	- Baggrund:            #0f0f12
-	- Overflader:          #18181c
-	- Tekst primær:        #ededf0
-	- Tekst sekundær:      #a1a1aa (på #0f0f12)   — 7,8:1
-	- Kant:                #2e2e35
-	- Primær accent:       #9333ea + hvid tekst      — 5,4:1
-	- Stopur-knapperne beholder samme farver som i lyst tema.
-	- Bekræftelse (success): #10b981 + mørk tekst (#0f0f12)   — 7,5:1
-	- Tekst i primærfarven (links): #c084fc på mørk baggrund  — 6,7:1
-	- Fejlknapper: #dc2626 + hvid tekst — 4,8:1; baggrundsfarven bevares.
-	- Fejltekst og røde ikoner: #f87171 — 6,9:1 på #0f0f12,
-	  6,4:1 på #18181c og 5,4:1 på #26262c. Bruges også ved hover.
+| Princip | Regel |
+|---|---|
+| **Fitts' lov** | Klikbare elementer skal være mindst 44 × 44 px med mindst 8 px luft imellem. |
+| **Millers lov** | Information skal grupperes og opsummeres. |
+| **Gestalt** | Det, der hører sammen, skal stå samlet. |
+| **Gradvis afsløring** | Sjældne funktioner skal ligge i en menu, ikke på forsiden. |
+| **Konsistens** | Skrift, knapper, farver, hjørner og ord skal være de samme på alle sider. Samme farve skal altid betyde det samme (afsnit 3), og samme ting skal altid hedde det samme (afsnit 6). |
+| **Nielsen** | Status skal altid være synlig. Det, der ikke kan fortrydes, skal bekræftes. Alt andet skal kunne fortrydes. |
 
-- Enkelt-sletning og kategoriskift i tabeller bekræftes ikke: sletning kan fortrydes i 5 sekunder, kategori kan rettes igen. Sletning af en hel dag eller alt bekræftes stadig.
+---
+
+## 2. Tilgængelighed (WCAG 2.1 AA)
+
+- Kontrasten skal være mindst 4,5:1 for tekst og 3:1 for stor tekst.
+- Alt skal kunne bruges med tastatur, og fokus skal altid være synligt.
+- Farve må aldrig stå alene. Der skal også være tekst eller ikon.
+- Animationer skal afkortes, når brugeren har valgt reduceret bevægelse.
+- Al tekst skal være på dansk.
+
+---
+
+## 3. Farver
+
+| Rolle | Lyst tema | Mørkt tema |
+|---|---|---|
+| Baggrund | #fafafa | #0f0f12 |
+| Kort og dialoger | #ffffff | #18181c |
+| Tekst | #1a1a1a | #ededf0 |
+| Sekundær tekst | #666666 | #a1a1aa |
+| Kant | #e6e6ea | #2e2e35 |
+| Primær (knapper, fokus) | #9333ea | #9333ea (som tekst: #c084fc) |
+| Bekræftelse | #15803d | #10b981 |
+| Fejl og slet | #b91c1c | #dc2626 (som tekst: #f87171) |
+| Advarsel (med mørk tekst) | #ffd23a | #ffd23a |
+| Info | #0e7490 | #0e7490 |
+
+- Kun farverne i tabellen må bruges. Alle par opfylder kravet til kontrast, og nye farver skal måles, før de tages i brug.
+- Signaturgradienten (#6366f1 → #9333ea → #d946ef) må kun bruges i logo og favicon.
+
+---
+
+## 4. Skrift og komponenter
+
+- **Skrift:** Poppins skal bruges overalt. Overskrifter skal have vægt 600 og brødtekst 400.
+- **Uret:** tallene skal have fast bredde, så de ikke hopper.
+- **Stopurets knapper:** skal være tre lige store knapper på faste pladser, 56 px høje, med glaseffekt, tekst og ikon.
+  - Start/Fortsæt skal være grøn (#15803d), Pause blå (#1d4ed8) og Afslut lilla (#9333ea).
+  - Nulstil skal være en lys sekundær knap.
+  - Før start skal Nulstil og Afslut være dæmpede.
+- **Hjørner:** knapper og felter skal have 12 px, kort 16 px og dialoger 20 px.
+- **Menulinjen:** skal være frostet glas.
+- **Mus over:** klikbare elementer skal ændre sig, når musen er over dem.
+
+---
+
+## 5. Bekræft eller fortryd
+
+| Handling | Regel |
+|---|---|
+| Kan ikke fortrydes (slet dag, alt eller konto) | Skal bekræftes med „Annuller“ og „Slet“. |
+| Kan fortrydes (slet én registrering, nulstil) | Skal vise „Fortryd“ i 5 sekunder. |
+| Kan rettes igen (skift kategori) | Må ikke bekræftes. |
+
+---
+
+## 6. Ordliste
+
+Disse ord skal altid bruges for det samme:
+
+| Ord | Betyder | Ikke |
+|---|---|---|
+| Registrering | én gemt tid i en kategori | måling, post |
+| Kategori | den type opgave, tiden hører til | emne, type |
+| Stopur, Oversigt, Indstillinger | appens tre sider | andre navne |
+| Gem, Slet, Fortryd, Annuller | knappernes handlinger | OK, Ja, Fjern |
