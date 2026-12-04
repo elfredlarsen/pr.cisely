@@ -50,7 +50,6 @@ Lovable skal følge designguiden ved alle ændringer af brugerfladen (det står 
 | Fejl og slet | #b91c1c | #dc2626 (som tekst: #f87171) |
 | Advarsel (med mørk tekst) | #ffd23a | #ffd23a |
 | Info | #0e7490 | #0e7490 |
-| Pause | #1d4ed8 | #1d4ed8 |
 
 - Kun farverne i tabellen må bruges. Alle par opfylder kravet til kontrast, og nye farver skal måles, før de tages i brug.
 - Signaturgradienten (#6366f1 → #9333ea → #d946ef) må kun bruges i logo og favicon.
