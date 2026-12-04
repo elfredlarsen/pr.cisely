@@ -1,8 +1,6 @@
 # Designguide – pr:cisely
 
-Sagsbehandleren i skranken skal kunne måle tiden uden at bruge for meget mental belastning, også midt i en samtale og med mange afbrydelser. Derfor gælder: få valg, store knapper, samme udtryk overalt og tydelig feedback.
-
-Guiden gælder for alt, der bygges i pr:cisely.
+Sagsbehandleren i skranken skal kunne måle tiden midt i en samtale og med mange afbrydelser uden at tænke over appen. Derfor gælder: få valg, store knapper, samme udtryk overalt og tydelig feedback.
 
 ---
 
