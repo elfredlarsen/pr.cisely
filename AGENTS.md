@@ -5,6 +5,5 @@
 - ER diagram lives in docs/er-diagram.md and must be updated with schema changes. Why: keep documentation in sync.
 - Destructive text utilities use a separate text token from destructive backgrounds, including hover variants. Why: dark-theme error text needs contrast without changing button fills.
 - UI changes must follow DESIGN.md (design guide and style prompt). Why: consistent design across all pages.
+- Design, UX and accessibility rules live only in DESIGN.md; AGENTS.md holds technical and architecture rules. Why: the same rule written twice drifts apart and can contradict the guide.
 - Category operations must prevent deleting or hiding the user's last active category, both in the UI and in server validation. Why: the stopwatch always needs a valid category to record against.
-- Interactive elements keep a hit area of at least 44×44 px with 8 px spacing at every breakpoint; never shrink them with sm:/md: classes. Why: DESIGN.md Fitts' rule applies on desktop too.
-- Color tokens and text/icon usages must reach 4.5:1 contrast in both light and dark themes. Why: WCAG 2.1 AA requirement in DESIGN.md.
